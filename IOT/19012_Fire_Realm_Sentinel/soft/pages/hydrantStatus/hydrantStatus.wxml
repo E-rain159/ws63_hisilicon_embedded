@@ -1,0 +1,35 @@
+<view class="container">
+  
+  <!-- 消防栓列表 -->
+  <view class="section-title">消防栓实时状态</view>
+  <block wx:for="{{hydrantList}}" wx:key="id">
+    <view class="hydrant-card card" bindtap="navigateToDetails" data-id="{{item.id}}">
+      <view class="hydrant-header">
+        <text class="name">{{item.name}}</text>
+        <view class="status-badge {{item.status === '正常' ? 'normal' : 'abnormal'}}">
+          {{item.status}}
+        </view>
+      </view>
+      
+      <view class="hydrant-info">
+        <view class="info-item">
+          <text class="label">温度</text>
+          <text class="value">{{item.temperature}}°C</text>
+        </view>
+        <view class="info-item">
+          <text class="label">湿度</text>
+          <text class="value">{{item.humidity}}%</text>
+        </view>
+        <view class="info-item">
+          <text class="label">水压</text>
+          <text class="value">{{item.pressure}}KPa</text>
+        </view>
+      </view>
+      
+      <view class="hydrant-footer">
+        <text class="location">{{item.location}}</text>
+        <text class="time">更新: {{item.updateTime}}</text>
+      </view>
+    </view>
+  </block>
+</view>

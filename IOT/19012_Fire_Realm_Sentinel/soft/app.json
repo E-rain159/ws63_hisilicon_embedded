@@ -1,0 +1,19 @@
+{
+    "pages": [
+        
+      "pages/login/login",
+      "pages/hydrantStatus/hydrantStatus",
+      "pages/details/details",
+      "pages/charts/charts",
+      "pages/maintenance/maintenance"
+    ],
+    "window": {
+      "navigationBarBackgroundColor": "#1a73e8",
+      "navigationBarTitleText": "智能消防栓监测",
+      "navigationBarTextStyle": "white",
+      "backgroundColor": "#f8f9fa"
+    },
+    "sitemapLocation": "sitemap.json",
+    "style": "v2"
+  }
+  

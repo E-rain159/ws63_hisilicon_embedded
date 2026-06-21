@@ -1,0 +1,55 @@
+<view class="container">
+  <view class="header">
+    <view class="back-btn" bindtap="goBack">
+      <text class="icon">←</text>
+    </view>
+    <view class="title">{{hydrantName}} - 维护记录</view>
+    <view class="add-btn" bindtap="showAddForm">+ 添加</view>
+  </view>
+  
+  <!-- 添加新记录表单 -->
+  <view class="card add-form" wx:if="{{showForm}}">
+    <view class="form-title">添加维护记录</view>
+    <input class="input-field" placeholder="维护人员" bindinput="bindStaff" value="{{newRecord.staff}}"/>
+    <input class="input-field" placeholder="维护内容" bindinput="bindContent" value="{{newRecord.content}}"/>
+    <picker mode="date" bindchange="bindDate">
+      <view class="input-field">日期: {{newRecord.date || '选择日期'}}</view>
+    </picker>
+    <view class="btn-group">
+      <view class="btn-cancel" bindtap="hideAddForm">取消</view>
+      <view class="btn-confirm" bindtap="addRecord">保存</view>
+    </view>
+  </view>
+  
+  <!-- 维护记录列表 -->
+  <block wx:for="{{records}}" wx:key="id">
+    <view class="card record-item">
+      <view class="record-header"> 
+        <view class="record-title">{{item.content}}</view>
+        <view class="record-status {{item.status === '已完成' ? 'completed' : 'pending'}}">
+          {{item.status}}
+        </view>
+      </view>
+      <view class="record-info">
+        <view class="info-item">
+          <text class="label">维护人员:</text>
+          <text class="value">{{item.staff}}</text>
+        </view>
+        <view class="info-item">
+          <text class="label">日期:</text>
+          <text class="value">{{item.date}}</text>
+        </view>
+      </view>
+      <view class="record-footer">
+        <text class="record-id">记录ID: {{item.id}}</text>
+        <text class="record-time">创建: {{item.createTime}}</text>
+      </view>
+    </view>
+  </block>
+  
+  <!-- 空状态提示 -->
+  <view class="empty-tip" wx:if="{{records.length === 0}}">
+    <text>暂无维护记录</text>
+    <text class="tip-hint">点击右上角"添加"按钮创建新记录</text>
+  </view>
+</view>

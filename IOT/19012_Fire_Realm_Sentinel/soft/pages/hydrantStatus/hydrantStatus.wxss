@@ -1,0 +1,101 @@
+.status-bar {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 30rpx 0;
+    margin-bottom: 40rpx;
+  }
+  
+  .status-item {
+    flex: 1;
+  }
+  
+  .status-item .label {
+    color: #5f6368;
+    font-size: 28rpx;
+    display: block;
+  }
+  
+  .status-item .value {
+    font-size: 40rpx;
+    font-weight: bold;
+    display: block;
+    margin-top: 10rpx;
+  }
+  
+  .section-title {
+    font-size: 36rpx;
+    font-weight: bold;
+    margin: 20rpx 0 30rpx;
+    color: #202124;
+  }
+  
+  .hydrant-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30rpx;
+  }
+  
+  .name {
+    font-size: 36rpx;
+    font-weight: bold;
+    color: #202124;
+  }
+  
+  .status-badge {
+    font-size: 26rpx;
+    padding: 8rpx 20rpx;
+    border-radius: 40rpx;
+  }
+  
+  .normal {
+    background: #e6f4ea;
+    color: #137333;
+  }
+  
+  .abnormal {
+    background: #fce8e6;
+    color: #a50e0e;
+  }
+  
+  .hydrant-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30rpx;
+  }
+  
+  .info-item {
+    flex: 1;
+    text-align: center;
+  }
+  
+  .icon {
+    width: 50rpx;
+    height: 50rpx;
+    display: block;
+    margin: 0 auto 10rpx;
+  }
+  
+  .label {
+    color: #5f6368;
+    font-size: 26rpx;
+    display: block;
+  }
+  
+  .value {
+    font-size: 32rpx;
+    font-weight: 500;
+    display: block;
+    margin-top: 6rpx;
+  }
+  
+  .hydrant-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 26rpx;
+    color: #5f6368;
+    padding-top: 20rpx;
+    border-top: 1rpx solid #eee;
+  }
+  

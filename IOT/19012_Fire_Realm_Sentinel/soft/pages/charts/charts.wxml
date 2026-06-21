@@ -1,0 +1,9 @@
+<view class="container">
+  <view class="header">
+    <view class="back-btn" bindtap="goBack">
+      <image src="/images/back.png" class="back-icon"></image>
+    </view>
+    <view class="title">数据趋势图</view>
+  </view>
+  <ec-canvas id="mychart-dom-bar" canvas-id="mychart-bar" ec="{{ec}}"></ec-canvas>
+</view> 

@@ -1,0 +1,126 @@
+.hydrant-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30rpx;
+    margin-bottom: 30rpx;
+  }
+  
+  .hydrant-header .name {
+    font-size: 44rpx;
+    font-weight: bold;
+  }
+  
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 20rpx 0;
+    border-bottom: 1rpx solid #eee;
+  }
+  
+  .info-row:last-child {
+    border-bottom: none;
+  }
+  
+  .label {
+    color: #5f6368;
+  }
+  
+  .value {
+    font-weight: 500;
+  }
+  
+  .section-title {
+    font-size: 34rpx;
+    font-weight: bold;
+    margin-bottom: 30rpx;
+    color: #202124;
+  }
+  
+  .data-grid {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+  }
+  
+  .data-item {
+    flex: 1;
+  }
+  
+  .data-value {
+    font-size: 44rpx;
+    font-weight: bold;
+    color: #1a73e8;
+  }
+  
+  .data-label {
+    color: #5f6368;
+    font-size: 28rpx;
+    margin-top: 10rpx;
+  }
+  
+  .alert-item {
+    padding: 25rpx 0;
+    border-bottom: 1rpx solid #eee;
+  }
+  
+  .alert-item:last-child {
+    border-bottom: none;
+  }
+  
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15rpx;
+  }
+  
+  .alert-type {
+    background: #fce8e6;
+    color: #d93025;
+    padding: 6rpx 16rpx;
+    border-radius: 8rpx;
+    font-size: 26rpx;
+  }
+  
+  .alert-time {
+    color: #5f6368;
+    font-size: 26rpx;
+  }
+  
+  .alert-desc {
+    font-size: 28rpx;
+  }
+
+  /* 添加角度数据样式 */
+.data-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .data-item {
+    width: 48%;
+    text-align: center;
+    margin-bottom: 30rpx;
+  }
+  
+  /* 异常点样式 */
+  .alert-point {
+    display: inline-block;
+    background: #fce8e6;
+    color: #d93025;
+    padding: 6rpx 16rpx;
+    border-radius: 8rpx;
+    margin-right: 10rpx;
+    margin-bottom: 10rpx;
+    font-size: 26rpx;
+  }
+.btn-danger {
+    background: #d63031;
+    color: white;
+    border-radius: 50rpx;
+    text-align: center;
+    padding: 20rpx 0;
+    font-size: 32rpx;
+    margin: 40rpx 0;
+  }

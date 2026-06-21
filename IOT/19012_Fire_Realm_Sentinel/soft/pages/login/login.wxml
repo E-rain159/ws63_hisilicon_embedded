@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="login-card card">
+    <text class="title">智能消防栓监测系统</text>
+    
+    <input class="input-field" placeholder="请输入用户名" bindinput="bindUsername" value="{{username}}" />
+    <input class="input-field" placeholder="请输入密码" password bindinput="bindPassword" value="{{password}}" />
+    
+    <view class="btn-primary" bindtap="login">登 录</view>
+    
+    <view style="text-align: center; color: #666; font-size: 28rpx; margin-top: 30rpx;">
+      <text>忘记密码?</text>
+    </view>
+  </view>
+</view>

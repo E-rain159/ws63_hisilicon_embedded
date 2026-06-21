@@ -1,0 +1,82 @@
+<view class="container">
+  <view class="hydrant-header card">
+    <view class="name">{{currentHydrant.name}}</view>
+    <view class="status-badge {{currentHydrant.status === '正常' ? 'normal' : 'abnormal'}}">
+      {{currentHydrant.status}}
+    </view>
+  </view>
+  
+  <view class="card">
+    <view class="section-title">基本信息</view>
+    <view class="info-row">
+      <text class="label">位置</text>
+      <text class="value">{{currentHydrant.location}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">编号</text>
+      <text class="value">{{currentHydrant.id}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">安装日期</text>
+      <text class="value">2023-05-15</text>
+    </view>
+  </view>
+  
+  <view class="card">
+  <view class="section-title">实时数据</view>
+  <view class="data-grid">
+    <view class="data-item" bindtap="navigateToChart" data-type="temperature">
+      <view class="data-value">{{currentHydrant.temperature}}°C</view>
+      <view class="data-label">温度</view>
+    </view>
+    <view class="data-item" bindtap="navigateToChart" data-type="humidity">
+      <view class="data-value">{{currentHydrant.humidity}}%</view>
+      <view class="data-label">湿度</view>
+    </view>
+    <view class="data-item" bindtap="navigateToChart" data-type="pressure">
+      <view class="data-value">{{currentHydrant.pressure}}KPa</view>
+      <view class="data-label">水压</view>
+    </view>
+  </view>
+</view>
+
+  <view class="card">
+  <view class="section-title">消防栓角度</view>
+  <view class="data-grid">
+    
+    <view class="data-item" bindtap="navigateToChart" data-type="angle_x">
+      <view class="data-value">{{currentHydrant.angle_x}}°</view>
+      <view class="data-label">X角度</view>
+    </view>
+    
+    <view class="data-item" bindtap="navigateToChart" data-type="angle_y">
+      <view class="data-value">{{currentHydrant.angle_y}}°</view>
+      <view class="data-label">Y角度</view>
+    </view>
+  </view>
+</view>
+
+
+  <view class="card">
+  <view class="section-title">设备状态详情</view>
+  
+  <view class="info-row">
+    <text class="label">维修状态</text>
+    <text class="value {{needsRepair ? 'repair-needed' : ''}}">
+      {{needsRepair ? '需要维修' : '无需维修'}}
+    </text>
+  </view>
+  
+  <view class="info-row">
+    <text class="label">异常点</text>
+    <text class="value">{{Alert}}</text>
+  </view>
+  
+</view>
+<view class="card">
+  <view class="btn-primary" bindtap="navigateToMaintenance">维护记录</view>
+</view>
+<view class="card">
+  <view class="btn-danger" bindtap="deleteAll">数据清空（包括维护记录）</view>
+</view>
+</view>
